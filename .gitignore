@@ -2,4 +2,4 @@
 archive/*
 drive-*
 System Volume Information/*
-machine_measurements
+machine_measurements.csv
