@@ -1,0 +1,4 @@
+*.h5
+archive/*
+drive-*
+System Volume Information/*
